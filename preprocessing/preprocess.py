@@ -6,7 +6,9 @@ output_folder = "../dataset/processed"
 
 os.makedirs(output_folder, exist_ok=True)
 
-TARGET_SIZE = 1024  # 🔥 Increase this (not 640)
+TARGET_SIZE = 1536  # 🔥 Increase this (not 640)
+
+#1024, 1280, even 1536 (if GPU allows)
 
 def preprocess_for_yolo(image_path):
     img = cv2.imread(image_path)
